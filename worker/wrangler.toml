@@ -1,0 +1,13 @@
+name = "cloudflare_temp_email"
+main = "src/worker.ts"
+compatibility_date = "2024-09-23"
+
+[vars]
+DOMAINS = ["nqtoneforall.ggff.net"]
+ADMIN_PASSWORDS = ["MatKhauAdmin123"]
+PREFIX = "tmp"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "temp-mail-db"
+database_id = "DÁN_DATABASE_ID_Ở_BƯỚC_1_VÀO_ĐÂY"
