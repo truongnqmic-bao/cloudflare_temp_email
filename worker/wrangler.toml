@@ -10,4 +10,4 @@ PREFIX = "tmp"
 [[d1_databases]]
 binding = "DB"
 database_name = "temp-mail-db"
-database_id = "DÁN_DATABASE_ID_Ở_BƯỚC_1_VÀO_ĐÂY"
+database_id = "d5269e82-2d14-4b51-8321-345c0e62ab96"
