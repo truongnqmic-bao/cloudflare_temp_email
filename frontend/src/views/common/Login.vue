@@ -48,7 +48,7 @@ const {
     showAddressCredential, userSettings, addressPassword
 } = useGlobalState()
 
-const tabValue = ref('signin')
+const tabValue = ref('register')
 const credential = ref('')
 const emailName = ref("")
 const emailDomain = ref("")
